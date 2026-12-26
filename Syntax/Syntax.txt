@@ -1,5 +1,6 @@
 -- Key --
-
+if > after a statment then next line is in a block of code and needs to have an indent
+if ^ continue last line
 if # is before something it is a note
 if * is before something it is a definiton for a type/function idk man just trying to be structured
 if something is next - to then it is a function and that is what needs to be in the function
@@ -8,15 +9,22 @@ if something is in {} then it is an example of what you put there not inside of 
 
 # Varible types named
 * S before chars = string
+* F before chars = boolen (True/False) # can be capital or not
 * N before chars = int
-* F before chars = float
 * V before chars = varible
 
+# Comparitors
+* Equal_To = if {var1} is equal to {var2} then run code, if the strings are the same characters on every index then run code otherwise dont run code
+* Bigger_Than = if {var1} is bigger than {var2} then run code, complicated tho becuase when it comes to strings it changes if var1 is longer in characters then 
+    ^ var2 then run code otherwise its false
+* Smaller_Than = if {var1} is smaller than {var2} then run code, complicated tho becuase when it comes to strings it changes if var1 is shorter in characters then 
+    ^ var2 then run code otherwise its false
+* Or = {var1} - Or - {var2} # says if either of them are true run code
 # to define a varible you use word for a string, number for int/float and box for varible
 # you dont need to do a S before your string if you are putting it in a varible because its already defined as a word which is a string
 
 word {varname} = string varible
-number {varname} = number/float varible
+number {varname} = number varible
 box {varname} = varible
 
 -- Functions --
@@ -24,3 +32,11 @@ box {varname} = varible
 Say - {Choosen Varible Type} {whatever u wanna output but it has to be aligned to the choosen varible type}
 # Print whatever is inside the function brackets () into the terminal primaraly for debuging but can be used for cli apps
 
+If - {value/varible} - {Comparitors} - {value/varible} > 
+    {Code}
+
+Loop_If - {value/varible} - {Comparitors} - {value/varible} >
+    {Code}
+
+Loop_Repeat - {number of loops} >
+    {Code}
